@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дмитрий Григорян — Full-stack разработчик</title>
+  <meta name="description" content="Портфолио программиста Дмитрия Григоряна: проекты, навыки, контакты.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"></div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <a href="#home" class="logo">&lt;<span>IP</span>/&gt;</a>
+    <nav class="nav" id="nav">
+      <a href="#about">Обо мне</a>
+      <a href="#skills">Навыки</a>
+      <a href="#projects">Проекты</a>
+      <a href="#experience">Опыт</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="theme-toggle" aria-label="Сменить тему">🌙</button>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="eyebrow reveal">👋 Привет, меня зовут</p>
+        <h1 class="reveal"><span class="gradient-text">Дмитрий Григорян</span></h1>
+        <h2 class="reveal">Я <span id="typing"></span><span class="caret">|</span></h2>
+        <p class="lead reveal">Создаю быстрые, красивые и удобные веб-приложения. Люблю чистый код, продуманный UX и хорошие анимации.</p>
+        <div class="hero-buttons reveal">
+          <a href="#projects" class="btn btn-primary">Смотреть проекты</a>
+          <a href="#contact" class="btn btn-ghost">Связаться</a>
+        </div>
+        <div class="socials reveal">
+          <a href="https://github.com/your-username" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+          <a href="https://t.me/your_username" target="_blank" rel="noopener" aria-label="Telegram">Telegram</a>
+          <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+      <div class="hero-photo reveal">
+        <div class="photo-ring">
+          <div class="photo-frame">
+            <!-- Положите свою фотографию рядом с index.html под именем photo.jpg -->
+            <img src="photo.jpg" alt="Фото Ивана Петрова" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-fallback',textContent:'ИП'}))">
+          </div>
+        </div>
+        <div class="float-badge b1">⚡ JavaScript</div>
+        <div class="float-badge b2">🐍 Python</div>
+        <div class="float-badge b3">⚛️ React</div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Прокрутить вниз"><span></span></a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <h2 class="section-title reveal"><span>01.</span> Обо мне</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>Меня зовут <strong>Дмитрий Григорян</strong>, мне 18 лет, я живу в городе Иваново. Я full-stack разработчик с небольшим опытом 2 года: делаю сайты, веб-сервисы и ботов — от идеи и дизайна до деплоя.</p>
+          <p>Мне нравится разбираться, как всё устроено изнутри, решать сложные задачи и постоянно учиться новому. В свободное время пишу pet-проекты, участвую в хакатонах и вношу вклад в open-source.</p>
+          <p>Сейчас ищу интересные проекты и команду, где можно расти и приносить пользу.</p>
+          <ul class="facts">
+            <li><b>📍 Город:</b> Иваново, Россия</li>
+            <li><b>🎓 Образование:</b> ОГБПОУ ИЖК</li>
+            <li><b>💼 Статус:</b> Открыт к предложениям</li>
+            <li><b>🗣 Языки:</b> Русский, English (B2), Armenian</li>
+          </ul>
+        </div>
+        <div class="stats reveal">
+          <div class="stat"><span class="count" data-target="3">0</span><small>года опыта</small></div>
+          <div class="stat"><span class="count" data-target="25">0</span><small>проектов</small></div>
+          <div class="stat"><span class="count" data-target="12">0</span><small>клиентов</small></div>
+          <div class="stat"><span class="count" data-target="500">0</span><small>коммитов в месяц</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section" id="skills">
+      <h2 class="section-title reveal"><span>02.</span> Навыки</h2>
+      <div class="skills-grid">
+        <div class="skill reveal"><div class="skill-head"><span>HTML / CSS</span><span>95%</span></div><div class="bar"><i data-level="95"></i></div></div>
+        <div class="skill reveal"><div class="skill-head"><span>JavaScript / TypeScript</span><span>90%</span></div><div class="bar"><i data-level="90"></i></div></div>
+        <div class="skill reveal"><div class="skill-head"><span>React / Vue</span><span>85%</span></div><div class="bar"><i data-level="85"></i></div></div>
+        <div class="skill reveal"><div class="skill-head"><span>Node.js / Express</span><span>85%</span></div><div class="bar"><i data-level="85"></i></div></div>
+        <div class="skill reveal"><div class="skill-head"><span>Python / Django</span><span>75%</span></div><div class="bar"><i data-level="75"></i></div></div>
+        <div class="skill reveal"><div class="skill-head"><span>SQL / PostgreSQL</span><span>80%</span></div><div class="bar"><i data-level="80"></i></div></div>
+      </div>
+      <div class="tags reveal">
+        <span>Git</span><span>Docker</span><span>Linux</span><span>REST API</span><span>GraphQL</span>
+        <span>MongoDB</span><span>Redis</span><span>Figma</span><span>CI/CD</span><span>Tailwind</span>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section" id="projects">
+      <h2 class="section-title reveal"><span>03.</span> Проекты</h2>
+      <div class="filters reveal">
+        <button class="filter active" data-filter="all">Все</button>
+        <button class="filter" data-filter="web">Web</button>
+        <button class="filter" data-filter="bot">Боты</button>
+        <button class="filter" data-filter="tool">Инструменты</button>
+      </div>
+      <div class="projects-grid" id="projects-grid">
+        <article class="card tilt reveal" data-category="web">
+          <div class="card-img g1"><span>🛒</span></div>
+          <div class="card-body">
+            <h3>Интернет-магазин</h3>
+            <p>Полноценный e-commerce: каталог, корзина, оплата, админ-панель.</p>
+            <div class="card-tags"><span>React</span><span>Node.js</span><span>PostgreSQL</span></div>
+            <div class="card-links"><a href="#" target="_blank" rel="noopener">Демо ↗</a><a href="#" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </article>
+        <article class="card tilt reveal" data-category="bot">
+          <div class="card-img g2"><span>🤖</span></div>
+          <div class="card-body">
+            <h3>Telegram-бот помощник</h3>
+            <p>Бот для напоминаний и заметок с AI-ответами. Более 2000 пользователей.</p>
+            <div class="card-tags"><span>Python</span><span>aiogram</span><span>Redis</span></div>
+            <div class="card-links"><a href="#" target="_blank" rel="noopener">Открыть ↗</a><a href="#" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </article>
+        <article class="card tilt reveal" data-category="web">
+          <div class="card-img g3"><span>📊</span></div>
+          <div class="card-body">
+            <h3>Дашборд аналитики</h3>
+            <p>Интерактивные графики и отчёты в реальном времени через WebSocket.</p>
+            <div class="card-tags"><span>Vue</span><span>D3.js</span><span>WebSocket</span></div>
+            <div class="card-links"><a href="#" target="_blank" rel="noopener">Демо ↗</a><a href="#" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </article>
+        <article class="card tilt reveal" data-category="tool">
+          <div class="card-img g4"><span>⚙️</span></div>
+          <div class="card-body">
+            <h3>CLI-утилита</h3>
+            <p>Консольный инструмент для автоматизации рутины разработчика.</p>
+            <div class="card-tags"><span>Node.js</span><span>TypeScript</span></div>
+            <div class="card-links"><a href="#" target="_blank" rel="noopener">npm ↗</a><a href="#" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </article>
+        <article class="card tilt reveal" data-category="web">
+          <div class="card-img g5"><span>🎮</span></div>
+          <div class="card-body">
+            <h3>Браузерная игра</h3>
+            <p>2D-игра на Canvas с рейтингом игроков и сохранением прогресса.</p>
+            <div class="card-tags"><span>JavaScript</span><span>Canvas</span><span>Firebase</span></div>
+            <div class="card-links"><a href="#" target="_blank" rel="noopener">Играть ↗</a><a href="#" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </article>
+        <article class="card tilt reveal" data-category="bot">
+          <div class="card-img g6"><span>💬</span></div>
+          <div class="card-body">
+            <h3>Discord-бот</h3>
+            <p>Модерация, музыка и мини-игры для сообществ на 10 000+ участников.</p>
+            <div class="card-tags"><span>discord.js</span><span>MongoDB</span></div>
+            <div class="card-links"><a href="#" target="_blank" rel="noopener">Добавить ↗</a><a href="#" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="section" id="experience">
+      <h2 class="section-title reveal"><span>04.</span> Опыт</h2>
+      <div class="timeline">
+        <div class="t-item reveal">
+          <div class="t-dot"></div>
+          <div class="t-card">
+            <span class="t-date">2024 — настоящее время</span>
+            <h3>Middle Full-stack разработчик</h3>
+            <h4>ООО «Технологии»</h4>
+            <p>Разработка и поддержка высоконагруженного веб-сервиса, ускорение загрузки на 40%, менторство джунов.</p>
+          </div>
+        </div>
+        <div class="t-item reveal">
+          <div class="t-dot"></div>
+          <div class="t-card">
+            <span class="t-date">2022 — 2024</span>
+            <h3>Junior Frontend разработчик</h3>
+            <h4>Студия «Пиксель»</h4>
+            <p>Вёрстка и разработка интерфейсов на React для клиентов из разных сфер.</p>
+          </div>
+        </div>
+        <div class="t-item reveal">
+          <div class="t-dot"></div>
+          <div class="t-card">
+            <span class="t-date">2020 — 2024</span>
+            <h3>Студент</h3>
+            <h4>ОГБПОУ ИЖК</h4>
+            <p>Факультет информационных систем и программирования. Участие в хакатонах и олимпиадах.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section" id="contact">
+      <h2 class="section-title reveal"><span>05.</span> Давайте работать вместе</h2>
+      <p class="contact-lead reveal">Есть идея, проект или вакансия? Напишите мне — отвечу в течение дня.</p>
+      <form class="form reveal" id="contact-form">
+        <div class="field"><input type="text" id="f-name" placeholder=" " required><label for="f-name">Ваше имя</label></div>
+        <div class="field"><input type="email" id="f-email" placeholder=" " required><label for="f-email">Email</label></div>
+        <div class="field"><textarea id="f-msg" rows="5" placeholder=" " required></textarea><label for="f-msg">Сообщение</label></div>
+        <button type="submit" class="btn btn-primary">Отправить ✉️</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <a href="#home" class="logo">&lt;<span>IP</span>/&gt;</a>
+        <p>Дмитрий Григорян<br>Full-stack разработчик</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li>📧 <a href="mailto:grigoran280808@gmail.com">grigoran280808@gmail.com</a></li>
+          <li>📱 <a href="tel:+79990000000">+7 (999) 000-00-00</a></li>
+          <li>📍 Иваново, Россия</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Соцсети</h4>
+        <ul>
+          <li><a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://t.me/your_username" target="_blank" rel="noopener">Telegram</a></li>
+          <li><a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://vk.com/your_username" target="_blank" rel="noopener">VK</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Дмитрий Григорян. Все права защищены.</span>
+      <a href="#home" class="to-top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="../JavaScript/script.js"></script>
+</body>
+</html>
